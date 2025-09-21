@@ -1,0 +1,130 @@
+.holder{
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.tit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tit img{
+    width: 150px;
+    height: 150px;
+}
+
+.header h1{
+    margin-top: 10px;
+    font-size: 65px;
+}
+
+.header ul{
+    display: flex;
+    list-style: none;
+    width: 50%;
+    justify-content: space-between;
+    align-items: center;
+   
+
+    
+    
+}
+.header ul li{
+    display: flex;
+    
+}
+
+.formDev{
+    display: flex;
+    border: 1px transparent solid;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px , rgba(31, 6, 6, 0.842) 0px 1px 2px;
+    border-radius: 20px;
+    width: 130vh;
+    padding: 0px;
+    background-image: url("../assets/imgs/logeimges/Big\ Sur\ abstract\ \(1\)\ .png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid transparent;
+    background-position: fixed;
+
+
+
+}
+
+.formc form input{
+    margin-top: 10px;
+}
+.formc form button{
+    height: 40px;
+    background: transparent;
+    outline: none;
+    border: 1px solid rgb(8, 101, 189);
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 10px;
+
+}
+.formc form button a{
+    text-decoration: none;
+    color:rgb(8, 101, 189) ;
+}
+.button_div{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.formc{
+    padding: 10px;
+    background: #fff;
+    border: solid transparent 1px;
+    border-radius: 20px 0px 0px 20px;
+}
+
+.outloger{
+    border-radius: 0px 20px 20px 0px;
+    backdrop-filter: blur(8px);
+    padding: 10px;
+}
+.outloger p{
+    color: #fff;
+    font-weight: bolder;
+}
+.claent{
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.claent h5{
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: none;
+}
+.clainIcon{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.clainIcon svg{
+    margin-bottom: 10px;
+    /* margin-right: 10px; */
+}

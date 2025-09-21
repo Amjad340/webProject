@@ -1,0 +1,11 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Rubik-light;
+}
+
+@font-face {
+    font-family: Rubik-light;
+    src: url('../assets/fonts/Rubik-LightItalic.ttf');
+}
+

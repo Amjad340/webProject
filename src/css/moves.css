@@ -1,0 +1,24 @@
+.video_div{
+    margin-top: 20px;
+    padding: 10px;
+}
+.video_card{
+    padding: 5px;
+    border: solid 1px transparent;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px , rgba(31, 6, 6, 0.842) 0px 1px 2px;
+    border-radius: 10px;
+
+    margin-top: 3px;
+
+
+
+}
+.video_card video{
+    width: 100%;
+}
+.video_info{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
